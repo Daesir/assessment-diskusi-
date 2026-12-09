@@ -365,7 +365,7 @@ function tgView(){
   $("#fin").onclick=()=>{if(tg.value.trim().length<20){tg.focus();return}S.step=5;render();window.scrollTo(0,0);submit()};
 }
 function rec(){const k1=pct(S.p1),k2=pct(S.p2);return{nama:S.nama,kelas:S.kelas,k1,k2,pengetahuan:Math.round((k1+k2)/2),p1:S.p1.slice(),p2:S.p2.slice(),isian:S.isi.slice(),tanggapan:S.resp,waktu:new Date().toISOString()}}
-const SHEET_URL="PASTE_URL_APPS_SCRIPT_DI_SINI";
+const SHEET_URL="https://script.google.com/macros/s/AKfycbx56bLNqmJsSdyOt3R2kxr_edfG7iAPs88pJ2fQ81JOcaxH3uebKThWVWpdQ8zDyt02/exec";
 async function submit(){
   const r=rec();let ok=false;
   r.p1=r.p1.join(" ");r.p2=r.p2.join(" ");r.isian=r.isian.join(" | ").replace(/\s+/g," ");r.tanggapan=r.tanggapan.replace(/\s+/g," ");
